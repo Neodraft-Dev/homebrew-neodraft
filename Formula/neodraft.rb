@@ -7,23 +7,23 @@ class Neodraft < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/turtle170/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-osx-arm64.tar.gz"
-      sha256 "270de52840e2d929c1cf9390970c68309d86a3bd741e3b9fbee1bf22ff418602"
+      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-osx-arm64.tar.gz"
+      sha256 "7dc1f70e0269fc978e724be3fd0d22f2c9b51f6804fcdf2133d957614a2012a7"
     end
     on_intel do
-      url "https://github.com/turtle170/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-osx-x64.tar.gz"
-      sha256 "62ae5fe5da19ab6b85746c3261dfb6202f8fa756e1c46bad5caf55526187af94"
+      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-osx-x64.tar.gz"
+      sha256 "56ad744c0189fce8951e44d66d70b4ccb6441bea5f9888ef478d78d9a5e86117"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/turtle170/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-linux-arm64.tar.gz"
-      sha256 "9d8f118a89bcb9ed78f3dccd039f7de66757afd6e1c38e4774a687b626263ea8"
+      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-linux-arm64.tar.gz"
+      sha256 "13ced8a2fb670ba5a7cc5d9ffed651d908357fc868fcf8c202e50c68c4eb7faa"
     end
     on_intel do
-      url "https://github.com/turtle170/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-linux-x64.tar.gz"
-      sha256 "cc7e17e9bfb4fc943ec879e9aa90621d9f86202a18f56a4a1877d6427b3d64a4"
+      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-linux-x64.tar.gz"
+      sha256 "78a14e831bf019f7101a7bc096e0d8e4fac3fe72ff54461b2502eecc9a491ce4"
     end
   end
 
