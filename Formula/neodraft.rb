@@ -2,28 +2,28 @@
 class Neodraft < Formula
   desc "Free coding for all ages, from blocks to SIMD and shaders"
   homepage "https://neodraft.pages.dev"
-  version "0.1.0"
+  version "1.0.0"
   license :cannot_represent # free to use under the Neodraft EULA; SDK is MIT
 
   on_macos do
     on_arm do
-      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-osx-arm64.tar.gz"
-      sha256 "7dc1f70e0269fc978e724be3fd0d22f2c9b51f6804fcdf2133d957614a2012a7"
+      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v1.0.0/neodraft-1.0.0-osx-arm64.tar.gz"
+      sha256 "dbe2c82a8b27ef2abc101636b36df1292295868c67a846baff784657c655ed78"
     end
     on_intel do
-      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-osx-x64.tar.gz"
-      sha256 "56ad744c0189fce8951e44d66d70b4ccb6441bea5f9888ef478d78d9a5e86117"
+      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v1.0.0/neodraft-1.0.0-osx-x64.tar.gz"
+      sha256 "67b38f6201818c527ba70d0da97d391e56c1c544be50fc6d57e7ac24ce9990ad"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-linux-arm64.tar.gz"
-      sha256 "13ced8a2fb670ba5a7cc5d9ffed651d908357fc868fcf8c202e50c68c4eb7faa"
+      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v1.0.0/neodraft-1.0.0-linux-arm64.tar.gz"
+      sha256 "291b592d47ea60f59e36ea51ca3a3304c60ba8c4fad070a3405d6ece66ffbb95"
     end
     on_intel do
-      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-linux-x64.tar.gz"
-      sha256 "78a14e831bf019f7101a7bc096e0d8e4fac3fe72ff54461b2502eecc9a491ce4"
+      url "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v1.0.0/neodraft-1.0.0-linux-x64.tar.gz"
+      sha256 "6871ffe4903b4b6acfc225b2e68706caf30f33ceb427a844fa962a05d7079baf"
     end
   end
 
